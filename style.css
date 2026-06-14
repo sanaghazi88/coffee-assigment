@@ -1,0 +1,513 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+
+.navbar {
+    background-color: #804826;
+    height: 100px;
+
+
+}
+
+
+
+
+.navbar-brand {
+    font-weight: 500;
+    font-size: 24px;
+    color: #e9d3b1;
+    transition: 0.3s color;
+}
+
+
+.signin-button {
+    background-color: #F9C06A;
+    color: #fff;
+    font-size: 14px;
+    padding: 8px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.signin-button:hover {
+    background-color: pink;
+    transform: scale(1.1);
+}
+
+.navbar-toggler {
+    border: none;
+    font-size: 1.25rem;
+}
+
+.navbar-toggler:focus,
+.btn-close:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.nav-link {
+    color: #f8e7d6;
+    font-weight: 500;
+    position: relative;
+}
+
+
+
+.nav-link:hover,
+.nav-link.active {
+    color: rgb(14, 13, 13);
+    font-weight: 600;
+
+}
+
+
+@media (min-width: 991px) {
+    .nav-link::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 0;
+        height: 2px;
+        background-color: #F9C06A;
+        visibility: hidden;
+        transition: 0.3s ease-in-out;
+
+    }
+
+    .nav-link:hover::before,
+    .nav-link.active::before {
+        width: 100%;
+        visibility: visible;
+    }
+}
+
+/* slidebar start */
+
+
+.sliding-bg-section {
+    width: 100%;
+    height: 15vh;
+    position: fixed;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+
+    background-image:
+        url(images/janko-ferlic-h9Iq22JJlGk-unsplash.jpg);
+
+    background-repeat: repeat-x;
+    background-size: auto 100%;
+
+    animation: slideBackground 30s linear infinite;
+}
+
+@keyframes slideBackground {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: -1440px 0;
+
+    }
+}
+
+.content {
+    color: white;
+    text-align: center;
+    z-index: 2;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* slide bar end */
+
+
+
+
+.hero-section {
+    background-image: url(images/janko-ferlic-h9Iq22JJlGk-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 120vh;
+
+}
+
+.hero1 {
+
+    margin-top: 100px;
+    margin-left: 100px;
+    padding-top: 150px;
+
+}
+
+
+.hero2 {
+    margin-top: 30px;
+    margin-left: 100px;
+
+}
+
+
+/* hero end */
+
+.sec0 {
+    width: 100%;
+    height: 80vh;
+    background-color: #fcfbfb;
+
+}
+.div0 {
+
+    display: flex;
+    gap: 100px;
+    object-fit: cover;
+    flex: 1;
+    padding-top: 100px;
+    padding-left:50px;
+
+}
+@media(max-width:768px) {
+    .sec0 {
+        flex-direction: column;
+    }
+}
+
+/* sec 0 end */
+
+
+.cup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sec1 {
+    height: 120vh;
+    width: 100%;
+
+    
+}
+
+.container5{
+
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #532e15;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.col-md-3 {
+    padding-top: 10px;
+
+}
+
+.sec2 {
+    height: 150vh;
+    width: 100%;
+    
+}
+
+.container6 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #532e15;
+    text-align: center;
+    padding-top: 200px;
+    
+    
+
+}
+
+.joinus {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+
+
+
+}
+
+/* 
+.container2 {
+    gap: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;} */
+
+.extra {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #532e15;
+    text-align: center;
+    margin-top: 10px;
+    padding-top: 30px;
+}
+
+.blast2 {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+
+
+
+}
+
+.signin-button:hover {
+    transform: scale(1.2);
+}
+
+.col:hover {
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.8);
+    /* transform: translateY(-10px) scale(1.02); */
+    /* transform: scale(1.1); */
+    transform: translateY(-30px) rotate(-5deg) scale(0.6);
+    /* transform: scale(1.2); */
+
+
+}
+
+
+
+
+.sec3 {
+    /* / background-image: url(images/matt-brett-ZYpnq8B3Wn0-unsplash.jpg); */
+    /* background-attachment: fixed; */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+}
+
+.div3 {
+    margin-top: 90px;
+    margin-left: 90px;
+    padding-top: 90px;
+}
+
+.sec4 {
+
+    position: relative;
+    height: 120vh;
+    width: 100%;
+    overflow: hidden;
+
+}
+
+#bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* z-index: 2; */
+    object-fit: cover;
+    /* object-position: center; */
+}
+
+.img-container {
+    position: absolute;
+    /* z-index: -1; */
+    margin: 100px 0 0 200px;
+    height: 450px;
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    
+
+
+}
+
+.img-container img {
+
+    width: 20%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    transition: all ease-in-out 0.5s;
+    
+}
+
+.img-container img:hover {
+    width: 50%;
+}
+
+.heading {
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    text-align: center;
+    position: relative;
+    /* z-index: -1; */
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 8px;
+    height: 15vh;
+    /* margin-top: 30px; */
+}
+
+.sec5 {
+    width: 100%;
+    height: 130vh;
+
+
+}
+
+.div5 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    justify-content: center;
+    color: #532e15;
+    padding-top: 200px;
+
+
+}
+
+.testimonial-content {
+
+    color: #532e15;
+    text-align: center;
+    z-index: 2;
+    background: rgba(247, 224, 224, 0.6);
+    /* Dim overlay filter */
+    padding: 20px;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: 350px;
+    word-spacing: 1px;
+    margin-bottom: 0px;
+
+
+
+
+
+}
+
+.profile {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    justify-content: center;
+    color: #532e15;
+    margin-bottom: 200px;
+
+}
+
+.quote-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 750px;
+}
+
+.profile img:hover {
+    transform: scale(1.2);
+
+}
+
+
+.subscribe-section {
+    background: url(images/Group\ 36.png) no-repeat center center/cover;
+    /* Replace with your image */
+    padding: 200px 20px;
+    text-align: center;
+    color: white;
+    height: 80vh;
+    width: 100%;
+}
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+input[type="email"] {
+    padding: 15px;
+    border: none;
+    width: 70%;
+    /* To mimic the image, ensure no border-radius on the right */
+    border-radius: 4px 0 0 4px;
+}
+
+button {
+    padding: 15px 30px;
+    background-color: #d19e66;
+    /* Light brown/tan color from image */
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+    /* Rounded only on the right */
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #633c18;
+}
+
+footer {
+    width: 100%;
+    height: 90vh;
+    background-color: #804826;
+    padding-top: 80px;
+    background-image: url(images/fotter_image.png);
+    /* background-attachment: fixed; */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
+.col {
+    font-weight: 900;
+    font-size: 14px;
+
+}
+
+.col-md-2 {
+
+    color: white;
+    text-align: center;
+    z-index: 2;
+    background: rgba(0, 0, 0, 0.5);
+    /* Dim overlay filter */
+    padding: 20px;
+    border-radius: 8px;
+}
+.last {
+
+display: flex;
+    align-items: center;
+    justify-content: center;
+     font-size: 20px;
+     font-weight: 500;
+     
+
+
+
+
+ }
+ html{
+    scroll-behavior: smooth;
+ }
+
+ .gototop {
+    /* font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+    background-color: #443d42;
+     color: #dfdbd9;
+     text-decoration: none;
+ }
